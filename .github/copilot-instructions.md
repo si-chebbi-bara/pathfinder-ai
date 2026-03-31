@@ -84,7 +84,6 @@ npm run lint    # Run ESLint checks
 ## Future Enhancements
 - Larger configurable grid sizes
 - Bidirectional search algorithm
-- A* algorithm (has Manhattan heuristic already)
 - Random maze generator
 - Dark mode theme
 - Step-by-step execution mode

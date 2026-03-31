@@ -130,7 +130,6 @@
 - [x] Location: algorithms.js, line 2
 - [x] Export: `export const heuristic = (pos, goal) => ...`
 - [x] Used in: Greedy Best-First Search
-- [x] Used in: A* (kept for future use)
 
 **Implementation:**
 ```javascript

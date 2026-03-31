@@ -37,7 +37,7 @@ path-finder/
 │   │   ├── Cell.jsx          # Individual grid cell component
 │   │   ├── Grid.jsx          # Grid container component
 │   │   └── Controls.jsx      # Control panel component
-│   ├── algorithms.js         # BFS & A* implementations
+│   ├── algorithms.js         # BFS, DFS, UCS & Greedy implementations
 │   ├── App.jsx              # Main application component
 │   ├── main.jsx             # React entry point
 │   └── index.css            # Global styles
@@ -265,11 +265,11 @@ This project demonstrates:
 ### Scenario 1: Simple Path
 - 10x10 grid with minimal obstacles
 - Good for understanding basic pathfinding
-- BFS and A* should find identical paths
+- BFS, DFS, UCS, and Greedy should all find viable paths
 
 ### Scenario 2: Complex Maze
 - Multiple obstacles forcing longer routes
-- A* typically explores fewer nodes than BFS
+- Greedy typically explores fewer nodes than BFS but may not find the shortest path
 - Demonstrates heuristic benefits
 
 ### Scenario 3: Impossible Path
